@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+uploads
+.venv
+.env*
+.git
+.aistudio
+**/__pycache__

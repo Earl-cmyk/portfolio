@@ -1,0 +1,497 @@
+{
+  "profile": {
+    "id": 1,
+    "brandName": "JALFRIS",
+    "fullName": "Earl Jhon D. Dimla",
+    "headline": "Engineering systems, software craft, and clear technical writing.",
+    "subheadline": "Computer Engineering student at Polytechnic University of the Philippines working across full-stack web development, Python automation, IT operations, electronics prototyping, research, and administrative support.",
+    "statusText": "Studying at PUP",
+    "availabilityLabel": "Available for select projects",
+    "availabilityState": "available",
+    "roles": [
+      "Full-stack Web Developer",
+      "Python Developer",
+      "IT Support & Technical Operations",
+      "Electronics & Engineering Enthusiast",
+      "Content Creator",
+      "Writer & Researcher",
+      "Administrative & Virtual Assistance"
+    ],
+    "bio": "I am Earl Jhon D. Dimla, a Computer Engineering student at the Polytechnic University of the Philippines (PUP). My work bridges software engineering, hands-on IT support, circuit prototyping, technical research, and structured digital operations. Every section of this portfolio is maintained directly through JALFRIS CONTROL so information stays accurate, grounded, and current.",
+    "educationInstitution": "Polytechnic University of the Philippines (PUP)",
+    "educationProgram": "Bachelor of Science in Computer Engineering",
+    "educationNote": "Currently studying — academic milestones and authorized documents can be updated via JALFRIS CONTROL.",
+    "technicalBackground": "Across coursework, personal builds, and field exposure, I focus on disciplined software architecture (Python, SQL/PostgreSQL, JavaScript, React, Vue, Java/Spring Boot), reliable IT troubleshooting and networking, embedded electronics with Arduino and PCB layout, and organized documentation workflows.",
+    "ojtOrganization": "DPWH Quezon City 2nd District Engineering Office",
+    "ojtRole": "OJT — IT & Technical Support",
+    "ojtSummary": "Hands-on IT and technical support exposure supporting workplace computing operations, hardware and software troubleshooting, basic network maintenance, and day-to-day technical assistance.",
+    "ojtMediaUrl": "/src/assets/images/creative_desk_1797812895914.jpg",
+    "avatarUrl": "/src/assets/images/profile_earl_1797812894419.jpg",
+    "email": "",
+    "phonePublic": "",
+    "socialLinks": []
+  },
+  "projects": [
+    {
+      "title": "TradeGuard AI",
+      "slug": "tradeguard-ai",
+      "summary": "Trading intelligence and paper-trading platform designed for disciplined strategy evaluation.",
+      "description": "An ongoing software project exploring structured paper-trading workflows, analytical journaling, and risk-focused trade review. This entry is fully editable in JALFRIS CONTROL — add verified screenshots, live links, repository URLs, and milestone updates as development progresses.",
+      "category": "Software & Web",
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "TypeScript",
+        "React"
+      ],
+      "imageUrl": "/src/assets/images/project_tradeguard_1797812894866.jpg",
+      "liveUrl": "",
+      "repoUrl": "",
+      "devStatus": "In Development",
+      "roleNotes": "Project concept, architecture, and ongoing implementation (editable entry).",
+      "isFeatured": true,
+      "isPublished": true,
+      "sortOrder": 1
+    },
+    {
+      "title": "ABSOLUDITY Writer",
+      "slug": "absoludity-writer",
+      "summary": "AI-assisted creative writing platform built for long-form drafting and manuscript organization.",
+      "description": "An editable showcase entry for ABSOLUDITY Writer, focused on structured manuscript workspaces, drafting workflows, and author-first writing tools. Screenshots, repository URLs, and deployment details can be updated directly from JALFRIS CONTROL once ready for public release.",
+      "category": "Creative Software",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "SQL",
+        "Web Architecture"
+      ],
+      "imageUrl": "/src/assets/images/project_absoludity_1797812895452.jpg",
+      "liveUrl": "",
+      "repoUrl": "",
+      "devStatus": "In Development",
+      "roleNotes": "Design direction, drafting workflow specification, and web development (editable entry).",
+      "isFeatured": true,
+      "isPublished": true,
+      "sortOrder": 2
+    }
+  ],
+  "expertise": [
+    {
+      "category": "software",
+      "title": "Python",
+      "description": "Scripting, task automation, data handling, and backend utilities.",
+      "sortOrder": 1
+    },
+    {
+      "category": "software",
+      "title": "SQL & PostgreSQL",
+      "description": "Relational schema design, querying, indexing, and structured data management.",
+      "sortOrder": 2
+    },
+    {
+      "category": "software",
+      "title": "JavaScript",
+      "description": "Interactive browser logic, DOM manipulation, and asynchronous API workflows.",
+      "sortOrder": 3
+    },
+    {
+      "category": "software",
+      "title": "HTML & CSS",
+      "description": "Semantic markup, responsive layouts, accessible forms, and editorial styling.",
+      "sortOrder": 4
+    },
+    {
+      "category": "software",
+      "title": "React",
+      "description": "Component-driven interfaces, hooks-based state management, and SPA routing.",
+      "sortOrder": 5
+    },
+    {
+      "category": "software",
+      "title": "Vue",
+      "description": "Reactive templates, modular frontend components, and lightweight interfaces.",
+      "sortOrder": 6
+    },
+    {
+      "category": "software",
+      "title": "Java & Spring Boot",
+      "description": "Object-oriented programming foundations and REST backend service structure.",
+      "sortOrder": 7
+    },
+    {
+      "category": "it_ops",
+      "title": "Server Monitoring",
+      "description": "Routine health observation, log checks, and availability tracking.",
+      "sortOrder": 1
+    },
+    {
+      "category": "it_ops",
+      "title": "OS Installation",
+      "description": "Clean operating system deployment, driver setup, and workstation configuration.",
+      "sortOrder": 2
+    },
+    {
+      "category": "it_ops",
+      "title": "Network Configuration",
+      "description": "Local area network setup, IP addressing, and connectivity diagnostics.",
+      "sortOrder": 3
+    },
+    {
+      "category": "it_ops",
+      "title": "RJ45 Termination",
+      "description": "Structured Ethernet cable crimping, T568A/B wiring standards, and continuity testing.",
+      "sortOrder": 4
+    },
+    {
+      "category": "it_ops",
+      "title": "Computer Troubleshooting",
+      "description": "Systematic hardware and software fault isolation and recovery.",
+      "sortOrder": 5
+    },
+    {
+      "category": "it_ops",
+      "title": "Hardware Maintenance",
+      "description": "Preventive cleaning, component inspection, and workstation upgrades.",
+      "sortOrder": 6
+    },
+    {
+      "category": "it_ops",
+      "title": "Technical Support",
+      "description": "Clear user-facing troubleshooting, documentation, and hands-on issue resolution.",
+      "sortOrder": 7
+    },
+    {
+      "category": "electronics",
+      "title": "Arduino",
+      "description": "Microcontroller prototyping, sensor interfacing, and embedded sketches.",
+      "sortOrder": 1
+    },
+    {
+      "category": "electronics",
+      "title": "PCB Design",
+      "description": "Schematic capture, board layout planning, and fabrication readiness.",
+      "sortOrder": 2
+    },
+    {
+      "category": "electronics",
+      "title": "Circuit Prototyping",
+      "description": "Breadboard testing, power validation, and iterative wiring checks.",
+      "sortOrder": 3
+    },
+    {
+      "category": "electronics",
+      "title": "Electronic Components",
+      "description": "Selection and handling of resistors, LEDs, connectors, wiring, and passive parts.",
+      "sortOrder": 4
+    },
+    {
+      "category": "electronics",
+      "title": "Hardware Troubleshooting",
+      "description": "Basic multimeter diagnostics, continuity checks, and circuit debugging.",
+      "sortOrder": 5
+    },
+    {
+      "category": "admin",
+      "title": "Scheduling",
+      "description": "Structured calendars, appointment tracking, and deadline coordination.",
+      "sortOrder": 1
+    },
+    {
+      "category": "admin",
+      "title": "Documentation",
+      "description": "Clean technical guides, reports, meeting notes, and standardized templates.",
+      "sortOrder": 2
+    },
+    {
+      "category": "admin",
+      "title": "Research",
+      "description": "Structured source gathering, topic synthesis, and annotated summaries.",
+      "sortOrder": 3
+    },
+    {
+      "category": "admin",
+      "title": "Data Entry",
+      "description": "Accurate spreadsheet organization, formatting, and record verification.",
+      "sortOrder": 4
+    },
+    {
+      "category": "admin",
+      "title": "Task Management",
+      "description": "Clear action lists, milestone tracking, and workflow follow-through.",
+      "sortOrder": 5
+    },
+    {
+      "category": "admin",
+      "title": "Digital Organization",
+      "description": "Folder taxonomy, naming conventions, and cloud workspace hygiene.",
+      "sortOrder": 6
+    },
+    {
+      "category": "admin",
+      "title": "Project Coordination",
+      "description": "Communication support, deliverable tracking, and status reporting.",
+      "sortOrder": 7
+    }
+  ],
+  "services": [
+    {
+      "title": "Website Development",
+      "category": "Software & Web",
+      "description": "Responsive portfolio, editorial, and informational websites built with clean modern markup.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Project goals, content outline, and preferred timeline.",
+      "sortOrder": 1
+    },
+    {
+      "title": "Web Application Development",
+      "category": "Software & Web",
+      "description": "Interactive full-stack web apps with relational databases, forms, and private management dashboards.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Feature list, user roles, and scope brief.",
+      "sortOrder": 2
+    },
+    {
+      "title": "Python Automation",
+      "category": "Software & Web",
+      "description": "Custom Python scripts for repetitive workflows, file organization, data processing, and reporting.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Sample input/output files and workflow description.",
+      "sortOrder": 3
+    },
+    {
+      "title": "Database and SQL Services",
+      "category": "Software & Web",
+      "description": "Relational schema design, PostgreSQL setup, query writing, and structured data cleanup.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Existing data structure or entity requirements.",
+      "sortOrder": 4
+    },
+    {
+      "title": "IT Troubleshooting",
+      "category": "IT Operations",
+      "description": "Diagnosis and resolution of workstation software issues, system errors, and configuration problems.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Device specs, symptoms, and error messages.",
+      "sortOrder": 5
+    },
+    {
+      "title": "Computer Maintenance",
+      "category": "IT Operations",
+      "description": "Routine servicing, OS setup, driver updates, storage cleanup, and preventive care.",
+      "startingPrice": "",
+      "availability": "By schedule",
+      "requirements": "Device model and preferred maintenance scope.",
+      "sortOrder": 6
+    },
+    {
+      "title": "RJ45 and Network Cable Services",
+      "category": "IT Operations",
+      "description": "Custom-length Ethernet cable termination, jack crimping, and basic continuity testing.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Cable lengths, quantities, and wiring standard.",
+      "sortOrder": 7
+    },
+    {
+      "title": "Electronics and PCB Design",
+      "category": "Electronics",
+      "description": "Early-stage circuit prototyping, Arduino builds, and schematic/PCB layout support.",
+      "startingPrice": "",
+      "availability": "Select availability",
+      "requirements": "Circuit goals, component list, and constraints.",
+      "sortOrder": 8
+    },
+    {
+      "title": "Small Electronic Components",
+      "category": "Electronics",
+      "description": "Supply requests for small prototyping parts such as resistors, LEDs, wires, and connectors.",
+      "startingPrice": "",
+      "availability": "Subject to stock",
+      "requirements": "Component values, specs, and quantities.",
+      "sortOrder": 9
+    },
+    {
+      "title": "Content Creation and Editing",
+      "category": "Creative & Media",
+      "description": "Short-form or long-form video editing, pacing refinement, and structured digital media packaging.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Source footage, target format, and deadline.",
+      "sortOrder": 10
+    },
+    {
+      "title": "Writing and Proofreading",
+      "category": "Creative & Media",
+      "description": "Technical write-ups, essays, narrative editing, clarity checks, and proofreading support.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Draft document, audience, and tone preference.",
+      "sortOrder": 11
+    },
+    {
+      "title": "Research Assistance",
+      "category": "Research & Admin",
+      "description": "Structured literature gathering, technical note synthesis, and organized documentation.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Research topic, format guidelines, and due date.",
+      "sortOrder": 12
+    },
+    {
+      "title": "Virtual Assistance",
+      "category": "Research & Admin",
+      "description": "Reliable remote support across task tracking, inbox organization, and recurring admin routines.",
+      "startingPrice": "",
+      "availability": "Part-time inquiry",
+      "requirements": "Weekly hours, tools used, and task summary.",
+      "sortOrder": 13
+    },
+    {
+      "title": "Administrative Support",
+      "category": "Research & Admin",
+      "description": "Documentation cleanup, spreadsheet maintenance, scheduling, and digital file coordination.",
+      "startingPrice": "",
+      "availability": "Open for inquiry",
+      "requirements": "Scope of records and deliverable format.",
+      "sortOrder": 14
+    }
+  ],
+  "components": [
+    {
+      "name": "Carbon / Metal Film Resistors",
+      "category": "Passives",
+      "specification": "1/4W assortment (various ohm values)",
+      "unitPrice": null,
+      "currency": "PHP",
+      "stockStatus": "Verify availability",
+      "stockQty": null,
+      "notes": "Unit pricing and exact values can be maintained in JALFRIS CONTROL.",
+      "sortOrder": 1
+    },
+    {
+      "name": "Standard LEDs (5mm)",
+      "category": "Optoelectronics",
+      "specification": "Red, green, yellow, blue, or white",
+      "unitPrice": null,
+      "currency": "PHP",
+      "stockStatus": "Verify availability",
+      "stockQty": null,
+      "notes": "Specify color and forward current requirement when inquiring.",
+      "sortOrder": 2
+    },
+    {
+      "name": "Jumper Wires & Hookup Wire",
+      "category": "Wiring",
+      "specification": "Male-to-male, male-to-female, female-to-female",
+      "unitPrice": null,
+      "currency": "PHP",
+      "stockStatus": "Verify availability",
+      "stockQty": null,
+      "notes": "Suitable for breadboard and Arduino prototyping.",
+      "sortOrder": 3
+    },
+    {
+      "name": "Pin Headers & Basic Connectors",
+      "category": "Connectors",
+      "specification": "2.54mm pitch headers and terminal blocks",
+      "unitPrice": null,
+      "currency": "PHP",
+      "stockStatus": "Verify availability",
+      "stockQty": null,
+      "notes": "Update live unit price and stock count inside JALFRIS CONTROL.",
+      "sortOrder": 4
+    },
+    {
+      "name": "RJ45 Modular Plugs",
+      "category": "Networking",
+      "specification": "Cat5e / Cat6 8P8C connectors",
+      "unitPrice": null,
+      "currency": "PHP",
+      "stockStatus": "Verify availability",
+      "stockQty": null,
+      "notes": "Available alongside cable termination inquiries.",
+      "sortOrder": 5
+    }
+  ],
+  "creativeWorks": [
+    {
+      "category": "content",
+      "title": "Video Editing & Digital Media Archive",
+      "description": "Editable placeholder slot ready for published video editing samples, social channels, embedded links, and audience notes uploaded via JALFRIS CONTROL.",
+      "thumbnailUrl": "/src/assets/images/creative_desk_1797812895914.jpg",
+      "externalUrl": "",
+      "fileUrl": "",
+      "fileName": "",
+      "workDate": "2026-12-01",
+      "publicationStatus": "Draft",
+      "audienceNote": "",
+      "isPublished": false,
+      "sortOrder": 1
+    },
+    {
+      "category": "literary",
+      "title": "Manuscripts & Short Fiction Archive",
+      "description": "Editable archive slot for books, novels, short stories, writing samples, cover artwork, and publication status updates.",
+      "thumbnailUrl": "/src/assets/images/project_absoludity_1797812895452.jpg",
+      "externalUrl": "",
+      "fileUrl": "",
+      "fileName": "",
+      "workDate": "2026-12-01",
+      "publicationStatus": "Draft",
+      "audienceNote": "",
+      "isPublished": false,
+      "sortOrder": 1
+    },
+    {
+      "category": "research",
+      "title": "Academic & Engineering Research Archive",
+      "description": "Editable slot for academic research papers, engineering documentation, PDF uploads, and executive summaries.",
+      "thumbnailUrl": "/src/assets/images/electronics_bench_1797812893877.jpg",
+      "externalUrl": "",
+      "fileUrl": "",
+      "fileName": "",
+      "workDate": "2026-12-01",
+      "publicationStatus": "Draft",
+      "audienceNote": "",
+      "isPublished": false,
+      "sortOrder": 1
+    }
+  ],
+  "monthlyChecklist": [
+    {
+      "id": "projects",
+      "label": "Review active projects, statuses, screenshots, and live/repo links",
+      "done": false
+    },
+    {
+      "id": "creative",
+      "label": "Publish new creative works, research PDFs, or manuscript drafts",
+      "done": false
+    },
+    {
+      "id": "services",
+      "label": "Update service availability, starting rates, and electronic component stock",
+      "done": false
+    },
+    {
+      "id": "calendar",
+      "label": "Block academic schedule, deadlines, and open consultation windows for next month",
+      "done": false
+    },
+    {
+      "id": "inquiries",
+      "label": "Review and reply to pending hire, commission, and parts inquiries",
+      "done": false
+    },
+    {
+      "id": "profile",
+      "label": "Confirm bio, PUP status, contact links, and authorized references",
+      "done": false
+    }
+  ]
+}
